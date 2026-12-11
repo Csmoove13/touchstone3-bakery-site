@@ -28,19 +28,25 @@
 <section>
     <h2>Request Information or Pre-Order</h2>
 
-    <form action="#" method="post">
+    <form id="bakery-form" action="#" method="post" novalidate> 
 
         <fieldset>
             <legend>Customer Information</legend>
 
             <label for="name">Name:</label><br>
             <input type="text" id="name" name="name" required><br><br>
+            <span id="name-error" class="error-message" role="alert"></span>
+ 
 
             <label for="email">Email:</label><br>
             <input type="email" id="email" name="email" required><br><br>
+            <span id="email-error" class="error-message" role="alert"></span>
+ 
 
             <label for="pickup-date">Pickup Date:</label><br>
-            <input type="date" id="pickup-date" name="pickup-date" required><br><br>
+            <input type="date" id="pickup-date" name="pickup-date" required><br><br>           
+            <span id="pickup-date-error" class="error-message" role="alert"></span>
+ 
         </fieldset>
 
         <fieldset>
@@ -52,9 +58,12 @@
                 <option value="preorder">Pre-Order</option>
                 <option value="question">General Question</option>
             </select><br><br>
+            <span id="request-type-error" class="error-message" role="alert"></span>
 
             <label for="items">Item Details:</label><br>
             <textarea id="items" name="items" rows="4" cols="40" required></textarea><br><br>
+            <span id="items-error" class="error-message" role="alert"></span>
+
 
             <label for="allergy-notes">Allergy Notes:</label><br>
             <textarea id="allergy-notes" name="allergy-notes" rows="3" cols="40"></textarea><br><br>
@@ -91,5 +100,6 @@
     <p>&copy; 2026 North Star Bakery. Freshly baked every day.</p>
 </footer>
 
+<script src="script.js"></script>
 </body>
 </html>

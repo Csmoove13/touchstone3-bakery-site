@@ -75,12 +75,59 @@
         </figcaption>
     </figure>
 </section>
+<section>
+    <h2>Choose Your Bakery Favorites</h2>
 
+    <p>
+        Select your favorite North Star Bakery products.
+        Your selections will be saved for your next visit.
+    </p>
+
+    <div class="favorites-options">
+
+        <p>
+            Artisan Bread
+            <button type="button" data-favorite="bread">
+                Add to Favorites
+            </button>
+        </p>
+
+        <p>
+            Fresh Pastries
+            <button type="button" data-favorite="pastries">
+                Add to Favorites
+            </button>
+        </p>
+
+        <p>
+            Custom Cakes
+            <button type="button" data-favorite="cakes">
+                Add to Favorites
+            </button>
+        </p>
+
+        <p>
+            Signature Loaf
+            <button type="button" data-favorite="loaf">
+                Add to Favorites
+            </button>
+        </p>
+
+    </div>
+
+    <h3>Your Saved Favorites</h3>
+
+    <ul id="favorites-list" aria-live="polite">
+        <li>No favorites selected yet.</li>
+    </ul>
+
+</section>
 </main>
 
 <footer>
     <p>&copy; 2026 North Star Bakery. Freshly baked every day.</p>
 </footer>
 
+<script src="script.js"></script>
 </body>
 </html>
